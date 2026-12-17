@@ -1,0 +1,165 @@
+{
+  "date": "2026-12-18",
+  "overview": "今日热点聚焦于食品安全与政府问责（哈尔滨猪肉事件）、国际政治（菲律宾副总统被弹劾、特朗普关于芯片的言论）以及娱乐热点（雪中悍刀行动画开播、高迪与大美离婚）。此外，刘亦菲的公开活动、体育新闻（孙颖莎、C罗）以及科技话题（超导、AI）也占据显著位置。",
+  "topics": [
+    {
+      "title": "国务院挂牌督办哈尔滨濒死猪肉事件",
+      "summary": "哈尔滨猪肉事件引发广泛关注，国务院已挂牌督办，人民日报呼吁必须一查到底，公众关注病猪肉流向及企业自证清白的合理性。",
+      "entryIndices": [
+        1,
+        7,
+        17,
+        39,
+        86,
+        121,
+        186,
+        201
+      ],
+      "sources": [
+        "toutiao-search",
+        "kuaishou-hot",
+        "weibo-search"
+      ]
+    },
+    {
+      "title": "菲律宾副总统莎拉被弹劾及后续",
+      "summary": "菲律宾副总统莎拉·杜特尔特被弹劾，随后被定罪免职，其39岁弟弟或接棒参加大选，引发政治动荡。",
+      "entryIndices": [
+        27,
+        34,
+        43
+      ],
+      "sources": [
+        "douyin-hot",
+        "toutiao-search"
+      ]
+    },
+    {
+      "title": "雪中悍刀行动画开播",
+      "summary": "热门小说《雪中悍刀行》动画版正式开播，剧情高潮迭起，吴素升境杀疯了等话题引发热议。",
+      "entryIndices": [
+        65,
+        89,
+        122,
+        156,
+        172
+      ],
+      "sources": [
+        "douyin-hot",
+        "kuaishou-hot"
+      ]
+    },
+    {
+      "title": "特朗普称美国不卖中国也能造好芯片",
+      "summary": "特朗普再次提及中美芯片贸易，表示若美国不卖，中国很快能造好，引发对科技自主能力的讨论。",
+      "entryIndices": [
+        59,
+        109,
+        142
+      ],
+      "sources": [
+        "toutiao-search",
+        "kuaishou-hot"
+      ]
+    },
+    {
+      "title": "网红高迪与大美离婚风波",
+      "summary": "网红高迪与大美官宣离婚，双方在社交媒体上互怼，大美晒出聊天记录，引发网友围观。",
+      "entryIndices": [
+        20,
+        87,
+        107,
+        137,
+        203
+      ],
+      "sources": [
+        "kuaishou-hot",
+        "weibo-search"
+      ]
+    },
+    {
+      "title": "刘亦菲多场活动引发关注",
+      "summary": "刘亦菲现身智界品牌之夜、深圳线下活动，并谈梦想，驾龄话题也登上热搜。",
+      "entryIndices": [
+        37,
+        104,
+        171,
+        196
+      ],
+      "sources": [
+        "kuaishou-hot",
+        "toutiao-search",
+        "weibo-search"
+      ]
+    },
+    {
+      "title": "国际局势与G20相关动态",
+      "summary": "卢拉拒绝签署G20宣言，日本官员高市在G20告状被无视，欧盟开启乌克兰入盟谈判，俄军动向受关注。",
+      "entryIndices": [
+        2,
+        18,
+        55,
+        67,
+        129,
+        187
+      ],
+      "sources": [
+        "douyin-hot",
+        "toutiao-search",
+        "kuaishou-hot"
+      ]
+    },
+    {
+      "title": "A股与经济热点",
+      "summary": "个人养老金额度调整、A股奇葩炒作、算力需求预测、地方银行降息等话题引发投资者关注。",
+      "entryIndices": [
+        5,
+        22,
+        80,
+        150,
+        204
+      ],
+      "sources": [
+        "toutiao-search",
+        "kuaishou-hot",
+        "weibo-search"
+      ]
+    },
+    {
+      "title": "游戏与电竞热点",
+      "summary": "白小纯对战凌杀的赛事结果、EDG/JDG/BLG转会期动态及Viper EDG相关话题受玩家关注。",
+      "entryIndices": [
+        0,
+        4,
+        29,
+        54,
+        57,
+        75,
+        91,
+        154
+      ],
+      "sources": [
+        "weibo-search",
+        "douyin-hot",
+        "kuaishou-hot"
+      ]
+    },
+    {
+      "title": "体育赛事与明星动态",
+      "summary": "孙颖莎夺冠、C罗打破头球纪录、雄鹿vs火箭、魔术vs骑士等比赛及球星动态。",
+      "entryIndices": [
+        16,
+        36,
+        51,
+        117,
+        132,
+        184
+      ],
+      "sources": [
+        "zhihu-search",
+        "kuaishou-hot",
+        "toutiao-search"
+      ]
+    }
+  ]
+}

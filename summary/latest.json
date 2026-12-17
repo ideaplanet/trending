@@ -1,370 +1,163 @@
 {
-  "date": "2026-12-12",
-  "overview": "今日热点呈现国际突发事件与国内民生政策并重的格局。国际方面，塞尔维亚首都郊区军工厂发生剧烈爆炸，已致超千人受伤，现场升起红色蘑菇云，引发全球关注。国内方面，霍启山与娜然的大婚成为娱乐焦点，香港特首及多位名流出席，同时王菲谢霆锋低调返京也引发热议。经济与民生领域，中央定调2027经济规划，生育支持政策再次强调，医保基金追缴工作成效显著。此外，第十六届中国航展盛大举行，展示了中国军事科技实力；中纪委连打两虎，湖北江西多名官员被查；全国多地遭遇降雪天气。国际局势上，以色列政局动荡，内塔尼亚胡拒绝下台；俄乌局势紧张，普京表态；美联储加息及特朗普政府人事变动牵动全球市场。四六级考试今日开考，成为全民话题。",
+  "date": "2026-12-18",
+  "overview": "今日热点聚焦于食品安全与政府问责（哈尔滨猪肉事件）、国际政治（菲律宾副总统被弹劾、特朗普关于芯片的言论）以及娱乐热点（雪中悍刀行动画开播、高迪与大美离婚）。此外，刘亦菲的公开活动、体育新闻（孙颖莎、C罗）以及科技话题（超导、AI）也占据显著位置。",
   "topics": [
     {
-      "title": "塞尔维亚军工厂爆炸致多人伤亡",
-      "summary": "塞尔维亚首都郊区发生剧烈爆炸，已致超千人受伤，现场升起红色蘑菇云，引发全球关注。",
+      "title": "国务院挂牌督办哈尔滨濒死猪肉事件",
+      "summary": "哈尔滨猪肉事件引发广泛关注，国务院已挂牌督办，人民日报呼吁必须一查到底，公众关注病猪肉流向及企业自证清白的合理性。",
       "entryIndices": [
-        3,
-        31,
-        35,
-        69,
-        90,
-        164,
-        266
-      ],
-      "sources": [
-        "douyin-hot",
-        "kuaishou-hot",
-        "weibo-search",
-        "toutiao-search"
-      ]
-    },
-    {
-      "title": "霍启山娜然大婚",
-      "summary": "霍启山与娜然的大婚成为今日娱乐焦点，香港特首及多位名流出席，婚礼酒会引发热议。",
-      "entryIndices": [
-        40,
-        48,
-        58,
-        66,
-        134,
-        148,
-        158,
-        199,
-        248,
-        270,
-        278,
-        302,
-        355
-      ],
-      "sources": [
-        "weibo-search",
-        "toutiao-search",
-        "kuaishou-hot",
-        "douyin-hot"
-      ]
-    },
-    {
-      "title": "第十六届中国航展",
-      "summary": "第十六届中国航展盛大举行，展示了中国军事科技实力，歼-11B、翼龙无人机等装备亮相。",
-      "entryIndices": [
-        18,
-        97,
-        138,
-        152,
-        172,
-        178,
-        207,
-        233,
-        267,
-        277,
-        297,
-        331,
-        367,
-        379,
-        388
-      ],
-      "sources": [
-        "kuaishou-hot",
-        "weibo-search",
-        "douyin-hot",
-        "toutiao-search"
-      ]
-    },
-    {
-      "title": "中纪委连打两虎 湖北江西多名官员被查",
-      "summary": "中纪委国家监委连打两虎，湖北原省长王晓东、江西省委宣传部原部长卢小青等多名官员被查。",
-      "entryIndices": [
-        62,
-        78,
-        81,
-        87,
-        113,
-        189,
-        322
-      ],
-      "sources": [
-        "toutiao-search",
-        "douyin-hot",
-        "weibo-search"
-      ]
-    },
-    {
-      "title": "以色列政局动荡 内塔尼亚胡拒绝下台",
-      "summary": "以色列新政府就职现场爆发争执，内塔尼亚胡发言超时仍拒绝下台，引发国际关注。",
-      "entryIndices": [
-        19,
-        30,
-        46,
-        92,
-        95,
-        102,
-        119,
-        123,
-        146,
-        193,
-        230,
-        246,
-        319
-      ],
-      "sources": [
-        "douyin-hot",
-        "toutiao-search",
-        "kuaishou-hot"
-      ]
-    },
-    {
-      "title": "四六级考试",
-      "summary": "今日四六级考试开考，各类作文、翻译、听力预测及答案在社交媒体上引发大量讨论。",
-      "entryIndices": [
-        0,
-        12,
-        16,
-        36,
-        38,
-        42,
-        46,
-        64,
-        93,
-        105,
-        125,
-        129,
-        169,
-        200,
-        231
-      ],
-      "sources": [
-        "weibo-search",
-        "douyin-hot"
-      ]
-    },
-    {
-      "title": "中国经济与民生关注",
-      "summary": "中央定调2027经济规划，强调生育支持政策，医保基金追缴成效显著，汽车出口创新高。",
-      "entryIndices": [
-        6,
-        9,
-        23,
-        41,
-        73,
-        75,
-        99,
-        109,
-        141,
-        157,
-        181,
-        209,
-        238,
-        267,
-        327
-      ],
-      "sources": [
-        "kuaishou-hot",
-        "toutiao-search",
-        "douyin-hot",
-        "weibo-search"
-      ]
-    },
-    {
-      "title": "美联储加息与特朗普政府人事变动",
-      "summary": "美联储宣布加息25个基点，特朗普政府多名高级幕僚离职，引发市场对全球经济走势的担忧。",
-      "entryIndices": [
-        139,
-        253,
-        277
-      ],
-      "sources": [
-        "zhihu-search",
-        "toutiao-search",
-        "toutiao-search"
-      ]
-    },
-    {
-      "title": "电竞与乒乓球赛事",
-      "summary": "AG战队、王楚钦等选手在各类电竞赛事和乒乓球比赛中晋级，成为今日体育热点。",
-      "entryIndices": [
+        1,
         7,
-        28,
-        32,
-        51,
-        82,
-        127,
-        155,
-        260,
-        359,
-        373
+        17,
+        39,
+        86,
+        121,
+        186,
+        201
       ],
       "sources": [
-        "douyin-hot"
-      ]
-    },
-    {
-      "title": "医保基金追缴与用药安全",
-      "summary": "国家医保局通报已追回医保基金312亿元，同时提醒人血白蛋白非神药，乱用有风险。",
-      "entryIndices": [
-        117,
-        137,
-        171,
-        311,
-        337
-      ],
-      "sources": [
-        "weibo-search",
         "toutiao-search",
         "kuaishou-hot",
-        "zhihu-search"
+        "weibo-search"
       ]
     },
     {
-      "title": "全国多地遭遇降雪天气",
-      "summary": "河南、湖南、吉林等地迎来降雪，郑州机场调集除冰车，多地启动应急响应。",
+      "title": "菲律宾副总统莎拉被弹劾及后续",
+      "summary": "菲律宾副总统莎拉·杜特尔特被弹劾，随后被定罪免职，其39岁弟弟或接棒参加大选，引发政治动荡。",
       "entryIndices": [
         27,
-        161,
-        170,
-        185,
-        203,
-        245,
-        336
+        34,
+        43
       ],
       "sources": [
-        "kuaishou-hot",
-        "toutiao-search",
-        "douyin-hot"
+        "douyin-hot",
+        "toutiao-search"
       ]
     },
     {
-      "title": "明星动态",
-      "summary": "娱乐圈热点包括王菲谢霆锋低调返京、张萌吃鱼生感染肝吸虫、霍启山婚礼等。",
+      "title": "雪中悍刀行动画开播",
+      "summary": "热门小说《雪中悍刀行》动画版正式开播，剧情高潮迭起，吴素升境杀疯了等话题引发热议。",
       "entryIndices": [
-        13,
+        65,
+        89,
+        122,
+        156,
+        172
+      ],
+      "sources": [
+        "douyin-hot",
+        "kuaishou-hot"
+      ]
+    },
+    {
+      "title": "特朗普称美国不卖中国也能造好芯片",
+      "summary": "特朗普再次提及中美芯片贸易，表示若美国不卖，中国很快能造好，引发对科技自主能力的讨论。",
+      "entryIndices": [
+        59,
+        109,
+        142
+      ],
+      "sources": [
+        "toutiao-search",
+        "kuaishou-hot"
+      ]
+    },
+    {
+      "title": "网红高迪与大美离婚风波",
+      "summary": "网红高迪与大美官宣离婚，双方在社交媒体上互怼，大美晒出聊天记录，引发网友围观。",
+      "entryIndices": [
         20,
-        57,
-        61,
-        88,
-        108,
-        132,
-        192,
-        239,
-        243,
-        261,
-        274,
-        292,
-        312,
-        328,
-        341,
-        356,
-        363,
-        375
+        87,
+        107,
+        137,
+        203
       ],
       "sources": [
-        "toutiao-search",
-        "weibo-search",
-        "douyin-hot",
-        "kuaishou-hot"
-      ]
-    },
-    {
-      "title": "纽约治安问题",
-      "summary": "纽约地铁治安问题持续引发关注，华人群体遭遇暴力事件，引发社会广泛讨论。",
-      "entryIndices": [
-        26,
-        96,
-        283,
-        340
-      ],
-      "sources": [
-        "zhihu-search",
         "kuaishou-hot",
-        "zhihu-search",
-        "zhihu-search"
+        "weibo-search"
       ]
     },
     {
-      "title": "美国梁杰财案",
-      "summary": "美国梁杰财案引发关注，特朗普致电中方，纽约大批民众在法院外声援。",
+      "title": "刘亦菲多场活动引发关注",
+      "summary": "刘亦菲现身智界品牌之夜、深圳线下活动，并谈梦想，驾龄话题也登上热搜。",
       "entryIndices": [
-        103,
-        214,
-        252
+        37,
+        104,
+        171,
+        196
       ],
       "sources": [
         "kuaishou-hot",
         "toutiao-search",
-        "toutiao-search"
+        "weibo-search"
       ]
     },
     {
-      "title": "AI短剧与网络热点",
-      "summary": "付费AI短剧受到广电支持，豆包听写时代来临，闲鱼拼多多月入话题引发热议。",
+      "title": "国际局势与G20相关动态",
+      "summary": "卢拉拒绝签署G20宣言，日本官员高市在G20告状被无视，欧盟开启乌克兰入盟谈判，俄军动向受关注。",
       "entryIndices": [
-        56,
-        101,
-        201,
-        194,
-        241,
-        268,
-        295
-      ],
-      "sources": [
-        "douyin-hot",
-        "weibo-search",
-        "weibo-search",
-        "douyin-hot",
-        "weibo-search",
-        "kuaishou-hot",
-        "kuaishou-hot"
-      ]
-    },
-    {
-      "title": "俄乌局势与普京表态",
-      "summary": "俄乌已同意“新年停火”，普京就个人经历接受采访，俄军加速进攻引发关注。",
-      "entryIndices": [
-        25,
-        118,
-        234,
-        287,
-        325
-      ],
-      "sources": [
-        "toutiao-search",
-        "toutiao-search",
-        "toutiao-search",
-        "kuaishou-hot",
-        "toutiao-search"
-      ]
-    },
-    {
-      "title": "日本军事动向与历史问题",
-      "summary": "日本将导弹架到北海道，高市早苗不愿承认战争罪行，引发国际社会声讨。",
-      "entryIndices": [
+        2,
+        18,
         55,
-        124,
-        126,
-        147,
-        250
+        67,
+        129,
+        187
       ],
       "sources": [
-        "kuaishou-hot",
-        "kuaishou-hot",
+        "douyin-hot",
         "toutiao-search",
-        "kuaishou-hot",
-        "toutiao-search"
+        "kuaishou-hot"
       ]
     },
     {
-      "title": "中美经贸关系",
-      "summary": "沙特对美投资承诺落空，中国企业赴美租算力，马斯克频繁为中国话题发声。",
+      "title": "A股与经济热点",
+      "summary": "个人养老金额度调整、A股奇葩炒作、算力需求预测、地方银行降息等话题引发投资者关注。",
       "entryIndices": [
-        45,
-        149,
-        217
+        5,
+        22,
+        80,
+        150,
+        204
       ],
       "sources": [
         "toutiao-search",
-        "toutiao-search",
+        "kuaishou-hot",
+        "weibo-search"
+      ]
+    },
+    {
+      "title": "游戏与电竞热点",
+      "summary": "白小纯对战凌杀的赛事结果、EDG/JDG/BLG转会期动态及Viper EDG相关话题受玩家关注。",
+      "entryIndices": [
+        0,
+        4,
+        29,
+        54,
+        57,
+        75,
+        91,
+        154
+      ],
+      "sources": [
+        "weibo-search",
+        "douyin-hot",
+        "kuaishou-hot"
+      ]
+    },
+    {
+      "title": "体育赛事与明星动态",
+      "summary": "孙颖莎夺冠、C罗打破头球纪录、雄鹿vs火箭、魔术vs骑士等比赛及球星动态。",
+      "entryIndices": [
+        16,
+        36,
+        51,
+        117,
+        132,
+        184
+      ],
+      "sources": [
+        "zhihu-search",
+        "kuaishou-hot",
         "toutiao-search"
       ]
     }
