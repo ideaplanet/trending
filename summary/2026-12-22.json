@@ -1,0 +1,237 @@
+{
+  "date": "2026-12-22",
+  "overview": "今日热点聚焦于高层人事变动与全球经济动态。浙江省委原书记易炼红因贪婪无度被“双开”，引发广泛关注。国际方面，塞尔维亚前总理武切维奇被捕，现任总统武契奇回应称其涉嫌腐败。科技领域，DeepSeek宣布向普通用户收费，引发AI行业讨论。此外，西安赛格商场坠楼事件排除刑事案件，宝马5系大幅降价刺激市场，东京楼市崩盘成为焦点，而“吃播离世”话题也引发社会对健康与行业的反思。临近冬至，各地习俗与养生话题热度攀升。",
+  "topics": [
+    {
+      "title": "易炼红被双开",
+      "summary": "浙江省委原书记易炼红因贪婪无度被开除党籍和公职，通报指出其家风不正。",
+      "entryIndices": [
+        1,
+        15,
+        174
+      ],
+      "sources": [
+        "toutiao-search",
+        "douyin-hot",
+        "weibo-search"
+      ]
+    },
+    {
+      "title": "塞尔维亚前总理武切维奇被捕",
+      "summary": "塞尔维亚前总理武切维奇被捕，现任总统武契奇回应称其涉嫌腐败。",
+      "entryIndices": [
+        4,
+        5,
+        53,
+        62
+      ],
+      "sources": [
+        "toutiao-search",
+        "douyin-hot",
+        "weibo-search"
+      ]
+    },
+    {
+      "title": "DeepSeek向普通用户收费",
+      "summary": "AI公司DeepSeek宣布将首次向普通用户收费，引发行业关注。",
+      "entryIndices": [
+        3,
+        21,
+        41
+      ],
+      "sources": [
+        "weibo-search",
+        "toutiao-search",
+        "douyin-hot"
+      ]
+    },
+    {
+      "title": "西安赛格商场坠楼事件",
+      "summary": "西安赛格商场发生商户负责人坠亡事件，官方通报排除刑事案件。",
+      "entryIndices": [
+        98,
+        118,
+        137,
+        159,
+        178
+      ],
+      "sources": [
+        "zhihu-search"
+      ]
+    },
+    {
+      "title": "东京楼市崩盘",
+      "summary": "东京房价暴跌，二手房降价创纪录，引发市场对日本房地产的担忧。",
+      "entryIndices": [
+        13,
+        28,
+        194
+      ],
+      "sources": [
+        "toutiao-search",
+        "weibo-search"
+      ]
+    },
+    {
+      "title": "宝马5系大幅降价",
+      "summary": "宝马5系裸车价跌破23万元，引发消费者关注及官方回应。",
+      "entryIndices": [
+        29,
+        69,
+        127,
+        155
+      ],
+      "sources": [
+        "toutiao-search",
+        "weibo-search"
+      ]
+    },
+    {
+      "title": "吃播离世/塌房",
+      "summary": "近年多名吃播网红离世，大胃王吃播行业面临塌房风险。",
+      "entryIndices": [
+        6,
+        152
+      ],
+      "sources": [
+        "weibo-search"
+      ]
+    },
+    {
+      "title": "冬至",
+      "summary": "冬至来临，各地习俗、养生及美食话题成为今日热点。",
+      "entryIndices": [
+        9,
+        24,
+        30,
+        49,
+        77,
+        99,
+        107,
+        120,
+        148,
+        149,
+        157,
+        190
+      ],
+      "sources": [
+        "weibo-search",
+        "toutiao-search",
+        "douyin-hot"
+      ]
+    },
+    {
+      "title": "AI技术进展",
+      "summary": "Anthropic营收份额领先，OpenAI发布新模型GPT-Ada，AI复原圆明园技术受关注。",
+      "entryIndices": [
+        39,
+        52,
+        94,
+        104
+      ],
+      "sources": [
+        "weibo-search",
+        "toutiao-search"
+      ]
+    },
+    {
+      "title": "国际关系",
+      "summary": "日本右翼势力动向、特朗普涉台言论及中日经贸往来成为焦点。",
+      "entryIndices": [
+        68,
+        101,
+        162,
+        187,
+        192,
+        200,
+        209
+      ],
+      "sources": [
+        "toutiao-search"
+      ]
+    },
+    {
+      "title": "体育赛事",
+      "summary": "浙BA篮球赛、斯诺克冠军赛及阿森纳vs曼联比赛结果引发热议。",
+      "entryIndices": [
+        34,
+        51,
+        113,
+        129,
+        188
+      ],
+      "sources": [
+        "douyin-hot",
+        "toutiao-search",
+        "weibo-search"
+      ]
+    },
+    {
+      "title": "明星动态",
+      "summary": "贾玲回归综艺、刘亦菲张凌赫合体、星光大赏相关话题及明星互动引发关注。",
+      "entryIndices": [
+        17,
+        47,
+        50,
+        56,
+        71,
+        102,
+        111,
+        119,
+        123,
+        136,
+        176,
+        199
+      ],
+      "sources": [
+        "weibo-search",
+        "toutiao-search",
+        "douyin-hot"
+      ]
+    },
+    {
+      "title": "经济与股市",
+      "summary": "世行上调中国增速预期，金价波动，A股表现及猪肉价格成为讨论焦点。",
+      "entryIndices": [
+        10,
+        12,
+        26,
+        32,
+        46,
+        54,
+        60,
+        90,
+        108,
+        115,
+        122,
+        142,
+        164,
+        170,
+        195
+      ],
+      "sources": [
+        "toutiao-search",
+        "douyin-hot",
+        "weibo-search"
+      ]
+    },
+    {
+      "title": "社会民生",
+      "summary": "震区安置、女童误饮身亡、网约车生存现状及广东大降温等社会民生话题受关注。",
+      "entryIndices": [
+        11,
+        22,
+        36,
+        66,
+        97,
+        132,
+        154
+      ],
+      "sources": [
+        "weibo-search",
+        "toutiao-search",
+        "douyin-hot"
+      ]
+    }
+  ]
+}
